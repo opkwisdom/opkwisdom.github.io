@@ -88,24 +88,26 @@ const PublicationCard = ({
             <div className="w-full">
               <div className="px-4">
                 <div className="text-center w-full">
-                  <h2 className="font-medium opacity-60 mb-2">{item.title}</h2>
+                  <h2 className="text-lg font-bold leading-snug mb-2">
+                    {item.title}
+                  </h2>
                   {item.conferenceName && (
-                    <p className="text-base-content opacity-50 text-sm">
+                    <p className="text-base-content opacity-80 text-sm italic">
                       {item.conferenceName}
                     </p>
                   )}
                   {item.journalName && (
-                    <p className="text-base-content opacity-50 text-sm">
+                    <p className="text-base-content opacity-80 text-sm italic">
                       {item.journalName}
                     </p>
                   )}
                   {item.authors && (
-                    <p className="text-base-content opacity-50 text-sm">
-                      Author: {item.authors}
+                    <p className="text-base-content opacity-70 text-sm">
+                      {item.authors}
                     </p>
                   )}
                   {item.description && (
-                    <p className="mt-2 text-base-content text-sm text-justify">
+                    <p className="mt-3 text-base-content text-sm text-justify line-clamp-5">
                       {item.description}
                     </p>
                   )}
