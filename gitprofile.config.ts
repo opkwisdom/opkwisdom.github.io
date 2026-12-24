@@ -20,7 +20,7 @@ const CONFIG = {
       },
       manual: {
         // Properties for manually specifying projects
-        projects: ['opkwisdom/MAGE', 'opkwisdom/ConvX', 'opkwisdom/rag-dataset'],
+        projects: ['opkwisdom/MAGE', 'opkwisdom/ConvX', 'opkwisdom/rag-dataset', 'opkwisdom/IR-REPO', 'opkwisdom/NIE-for-Improving-Children-Reading-Comprehension-Skills', 'opkwisdom/24-1-DA'],
       },
     },
     external: {},
