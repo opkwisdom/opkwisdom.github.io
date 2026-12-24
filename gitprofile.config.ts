@@ -89,7 +89,7 @@ const CONFIG = {
     },
     {
       institution: 'Sungkyunkwan University',
-      degree: "Bachelor's degree",
+      degree: "Bachelor's Degree, Double Major in Statistics & Computer Science and Engineering",
       from: '2019',
       to: '2025',
     },
