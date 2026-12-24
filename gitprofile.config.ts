@@ -89,7 +89,7 @@ const CONFIG = {
     },
     {
       institution: 'Sungkyunkwan University',
-      degree: 'Bachelor's degree',
+      degree: "Bachelor's degree",
       from: '2019',
       to: '2025',
     },
@@ -99,7 +99,7 @@ const CONFIG = {
       title: 'MAGE: Utility-Aware Re-ranking via Marginal Gain Estimator',
       conferenceName: 'WSDM 2027 Findings',
       authors: 'Junho Han, Minjun Choi, Keunha Kim and Youngjoong Ko',
-      link: 'TBD',
+      link: 'https://github.com/opkwisdom/MAGE',
       description:
         "Retrieval-Augmented Generation (RAG) grounds large language models (LLMs) in retrieved documents. However, retrieval relevance often differs from generation utility. Multi-stage pipelines add re-rankers to refine the initial ranking, but most cross-encoder re-rankers are trained to model query–document relevance. They do not model whether a document helps the LLM generate a correct answer. We introduce MAGE, a utility-based re-ranker that estimates each document's marginal gain, which is how much it improves the LLM's answer generation. MAGE predicts this signal from the LLM's hidden states via a lightweight module, the Contribution-Aware Former (CA-Former), and leaves the LLM frozen. Across three multi-hop QA benchmarks and three frozen readers, MAGE attains the best average F1, and the advantage holds under two unseen first-stage retrievers. Our analysis shows that these gains do not come from retrieving the answer more often, and cautions that containment-style retrieval metrics can mislead QA evaluation.",
     },
