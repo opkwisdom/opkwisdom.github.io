@@ -4,17 +4,12 @@ const CONFIG = {
   github: {
     username: 'opkwisdom', // Your GitHub org/user name. (This is the only required config)
   },
-  /**
-   * If you are deploying to https://<USERNAME>.github.io/, for example your repository is at https://github.com/arifszn/arifszn.github.io, set base to '/'.
-   * If you are deploying to https://<USERNAME>.github.io/<REPO_NAME>/,
-   * for example your repository is at https://github.com/arifszn/portfolio, then set base to '/portfolio/'.
-   */
   base: '/',
   projects: {
     github: {
       display: true, // Display GitHub projects?
       header: 'Github Projects',
-      mode: 'automatic', // Mode can be: 'automatic' or 'manual'
+      mode: 'manual', // Mode can be: 'automatic' or 'manual'
       automatic: {
         sortBy: 'stars', // Sort projects by 'stars' or 'updated'
         limit: 8, // How many projects to display.
@@ -25,37 +20,16 @@ const CONFIG = {
       },
       manual: {
         // Properties for manually specifying projects
-        projects: ['arifszn/gitprofile', 'arifszn/pandora'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
+        projects: ['opkwisdom/MAGE', 'opkwisdom/ConvX', 'opkwisdom/rag-dataset'],
       },
     },
-    external: {
-      header: 'My Projects',
-      // To hide the `External Projects` section, keep it empty.
-      projects: [
-        {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-        {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-      ],
-    },
+    external: {},
   },
-  seo: { title: 'Portfolio of Ariful Alam', description: '', imageURL: '' },
+  seo: { title: 'Portfolio of Junho Han', description: 'NLP/IR researcher at SKKU', imageURL: '' },
   social: {
-    linkedin: 'arifulalamszn',
-    x: 'arifulalamszn',
-    mastodon: 'arifszn@mastodon.social',
+    linkedin: 'junho-han',
+    x: '',
+    mastodon: '',
     researchGate: '',
     facebook: '',
     instagram: '',
@@ -65,104 +39,92 @@ const CONFIG = {
     udemy: '',
     dribbble: '',
     behance: '',
-    medium: 'arifszn',
-    dev: 'arifszn',
+    medium: '',
+    dev: '',
     stackoverflow: '', // example: '1/jeff-atwood'
     discord: '',
     telegram: '',
-    website: 'https://www.arifszn.com',
+    website: '',
     phone: '',
     email: '',
   },
   resume: {
     fileUrl:
-      'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf', // Empty fileUrl will hide the `Download Resume` button.
+      '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
-    'PHP',
-    'Laravel',
-    'JavaScript',
-    'React.js',
-    'Node.js',
-    'Nest.js',
-    'MySQL',
-    'PostgreSQL',
+    'Information Retrieval',
+    'RAG',
+    'Re-ranking',
+    'PyTorch',
     'Git',
     'Docker',
-    'PHPUnit',
-    'CSS',
-    'Antd',
-    'Tailwind',
+    'C',
+    'C++',
+    'Python',
   ],
   experiences: [
     {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'September 2021',
-      to: 'Present',
-      companyLink: 'https://example.com',
-    },
-    {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'July 2019',
-      to: 'August 2021',
-      companyLink: 'https://example.com',
+      company: 'NAVER',
+      position: 'Research Intern, KGR Team',
+      from: 'July 2026',
+      to: 'October 2026',
+      companyLink: 'https://www.navercorp.com',
     },
   ],
   certifications: [
     {
-      name: 'Lorem ipsum',
-      body: 'Lorem ipsum dolor sit amet',
-      year: 'March 2022',
-      link: 'https://example.com',
+      name: '',
+      body: '',
+      year: '',
+      link: '',
     },
   ],
   educations: [
     {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2015',
-      to: '2019',
+      institution: 'Sungkyunkwan University',
+      degree: 'Combined M.S.-Ph.D. Student, NLPLAB',
+      from: '2025',
+      to: 'Present',
     },
     {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2012',
-      to: '2014',
+      institution: 'Sungkyunkwan University',
+      degree: 'Bachelor's degree',
+      from: '2019',
+      to: '2025',
     },
   ],
   publications: [
     {
-      title: 'Publication Title',
-      conferenceName: '',
-      journalName: 'Journal Name',
-      authors: 'John Doe, Jane Smith',
-      link: 'https://example.com',
+      title: 'MAGE: Utility-Aware Re-ranking via Marginal Gain Estimator',
+      conferenceName: 'WSDM 2027 Findings',
+      authors: 'Junho Han, Minjun Choi, Keunha Kim and Youngjoong Ko',
+      link: 'TBD',
       description:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        "Retrieval-Augmented Generation (RAG) grounds large language models (LLMs) in retrieved documents. However, retrieval relevance often differs from generation utility. Multi-stage pipelines add re-rankers to refine the initial ranking, but most cross-encoder re-rankers are trained to model query–document relevance. They do not model whether a document helps the LLM generate a correct answer. We introduce MAGE, a utility-based re-ranker that estimates each document's marginal gain, which is how much it improves the LLM's answer generation. MAGE predicts this signal from the LLM's hidden states via a lightweight module, the Contribution-Aware Former (CA-Former), and leaves the LLM frozen. Across three multi-hop QA benchmarks and three frozen readers, MAGE attains the best average F1, and the advantage holds under two unseen first-stage retrievers. Our analysis shows that these gains do not come from retrieving the answer more often, and cautions that containment-style retrieval metrics can mislead QA evaluation.",
     },
     {
-      title: 'Publication Title',
-      conferenceName: 'Conference Name',
-      journalName: '',
-      authors: 'John Doe, Jane Smith',
-      link: 'https://example.com',
+      title: 'ConvX: A Lightweight Converter to Bridge Indexed Dense Representations and Large Language Models for Retrieval-Augmented Generation',
+      conferenceName: 'ACL 2026 Findings',
+      authors: 'Bonggeun Choi, Keunha Kim, Junho Han and Youngjoong Ko',
+      link: 'https://aclanthology.org/2026.findings-acl.1823/',
       description:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+        'Retrieval-Augmented Generation (RAG) has significantly advanced open-domain question answering systems by incorporating external knowledge into large language models. Despite its effectiveness, existing RAG pipelines suffer from critical efficiency limitations. In particular, modern transformer-based generators exhibit quadratic or higher computational complexity with respect to input sequence length and hidden dimensionality, leading to substantial inference latency as model scales and contextual inputs increase. This issue is exacerbated in RAG settings, where retrieved contexts substantially expand the input prompt. To alleviate this challenge, we propose an effective compression-based RAG framework, ConvX, that directly leverages indexed dense representations produced by a retriever, entirely substituting to long text contexts. Our approach expands a single dense representation into a fixed number of memory slots using a lightweight converter to provide rich lexical information. This design enables efficient knowledge integration while significantly reducing input length and computational overhead. Empirical evaluations demonstrate that the proposed model achieves competitive performances compared to the existing state-of-the-art model that uses a large ad-hoc context compressor, while offering substantially improved inference efficiency.',
+    },
+    {
+      title: 'Korean Paper Based Retrieval Augmented Generation Dataset',
+      journalName: 'KIISE 2026',
+      authors: 'Junho Han, Minjun Choi, Keunha Kim and Youngjoong Ko',
+      link: 'https://jok.kiise.or.kr/digital-library/106052',
+      description:
+        'Large language models (LLMs) trained on general domain data have limitations in specialized fields that are rich in information and technical terminology. Retrieval-augmented generation (RAG) improves answer accuracy and reliability by referencing external knowledge, making it particularly effective in specialized domains where pre-training data is scarce. However, there is a lack of public datasets for Korean specialized domains, highlighting the need for a dedicated retrieval-augmented generation dataset. This paper introduces a new Korean RAG dataset based on scientific and technical papers to support research in this area. We preprocessed existing document-query data to create a searchable corpus and extracted key phrases and key sentences suited for specialized applications. Additionally, we conducted a comprehensive quantitative evaluation of the dataset‘s quality. By reflecting the unique characteristics of scientific and technical papers, this dataset serves as a robust foundation for Korean RAG systems.',
     },
   ],
   // Display articles from your medium or dev account. (Optional)
-  blog: {
-    source: 'dev', // medium | dev
-    username: 'arifszn', // to hide blog section, keep it empty
-    limit: 2, // How many articles to display. Max is 10.
-  },
-  googleAnalytics: {
-    id: '', // GA3 tracking id/GA4 tag id UA-XXXXXXXXX-X | G-XXXXXXXXXX
-  },
+  blog: {},
+  googleAnalytics: {},
   // Track visitor interaction and behavior. https://www.hotjar.com
-  hotjar: { id: '', snippetVersion: 6 },
+  hotjar: {},
   themeConfig: {
     defaultTheme: 'lofi',
 
