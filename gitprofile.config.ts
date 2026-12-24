@@ -46,7 +46,7 @@ const CONFIG = {
     telegram: '',
     website: '',
     phone: '',
-    email: '',
+    email: 'hjunho2357@gmail.com',
   },
   resume: {
     fileUrl:
@@ -126,11 +126,11 @@ const CONFIG = {
   // Track visitor interaction and behavior. https://www.hotjar.com
   hotjar: {},
   themeConfig: {
-    defaultTheme: 'lofi',
+    defaultTheme: 'caramellatte',
 
     // Hides the switch in the navbar
     // Useful if you want to support a single color mode
-    disableSwitch: false,
+    disableSwitch: true,
 
     // Should use the prefers-color-scheme media-query,
     // using user system preferences, instead of the hardcoded defaultTheme
